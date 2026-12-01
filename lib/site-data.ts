@@ -1204,7 +1204,7 @@ export const LOCATIONS = [
 
 export const STATS = [
   { value: "15+", label: "Years Experience" },
-  { value: "1,000+", label: "Yelp & Google Reviews" },
+  { value: "1,000+", label: "5-Star Reviews" },
   { value: "5.0", label: "Star Rating" },
   { value: "C-28", label: "Licensed" },
 ] as const;

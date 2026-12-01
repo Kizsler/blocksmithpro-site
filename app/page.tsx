@@ -27,14 +27,14 @@ const YELP_URL = "https://www.yelp.com/biz/b-and-b-locksmith-and-security-daly-c
 
 const STATS_BAR = [
   { num: "15+", sub: "Years Experience", red: true, href: null },
-  { num: "1,000+", sub: "Yelp & Google reviews", red: false, href: YELP_URL },
+  { num: "1,000+", sub: "5-Star Reviews", red: false, href: YELP_URL },
   { num: "5.0★", sub: "Star Rating", red: false, href: null },
   { num: "C-28", sub: "Licensed", red: false, href: null },
 ] as const;
 
 const PROOF_STATS = [
   { num: "15+", label: "Years serving the Bay", sub: "Since 2011", red: true },
-  { num: "1,000+", label: "Yelp & Google reviews", sub: "5.0 on Yelp", red: false },
+  { num: "1,000+", label: "Five-star reviews", sub: "5.0 average", red: false },
   { num: "5.0★", label: "Average Yelp rating", sub: "Verified reviews", red: false },
   { num: "14", label: "Service disciplines", sub: "One team", red: false },
   { num: "Same-Day", label: "Emergency response", sub: "We pick up", red: false },
@@ -209,7 +209,7 @@ export default function Home() {
                   rel="noopener noreferrer"
                   className="underline-offset-4 hover:underline"
                 >
-                  1,000+ reviews on Yelp and Google
+                  1,000+ five-star reviews
                 </a>
                 <span className="hidden opacity-30 sm:inline">·</span>
                 <span>Licensed C-28 contractor</span>
