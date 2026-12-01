@@ -408,7 +408,7 @@ export default function Home() {
               className="text-xs uppercase tracking-[0.3em]"
               style={{ fontFamily: "var(--f-mono)", color: "#1A1A1A66" }}
             >
-              8 of {VISIBLE_SERVICES.length} disciplines
+              8 of 14 disciplines
             </p>
             <Link
               href="/services"
